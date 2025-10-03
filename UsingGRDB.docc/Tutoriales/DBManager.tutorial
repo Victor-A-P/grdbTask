@@ -1,0 +1,85 @@
+@Tutorial(time: 20) {
+    @Intro(title: "Creando tu Data Base Manager") {
+        Crea el Singleton que se encargará de manejar la conexión a ala base de datos
+        
+        @Image(source: <#file#>, alt: "<#accessible description#>")
+    }
+    
+    @Section(title: "Ejemplo") {
+        @ContentAndMedia {
+            En la documentación nos dan un ejemplo de como podemos comenzar a usar GRDB, analizemoslo antes de comenzar con nuestra propia conexión
+            
+            @Image(source: <#file#>, alt: "<#accessible description#>")
+        }
+        
+        @Steps {
+            @Step {
+                Crear la conexión a la base de datos
+                
+                @Code(name: "Ejemplo.swift", file: Ejemplo-01-01.swift)
+            }
+            
+            @Step {
+                Se define el esquema de la base de datos
+                
+                @Code(name: "Ejemplo.swift", file: Ejemplo-01-02.swift)
+            }
+            
+            @Step {
+                Definir el modelo de datos
+                
+                @Code(name: "Ejemplo.swift", file: Ejemplo-01-03.swift)
+            }
+            
+            @Step {
+                Lectura y escritura en la base de Datos
+                
+                @Code(name: "Ejemplo.swift", file: Ejemplo-01-04.swift)
+            }
+        }
+    }
+    
+    
+    @Section(title: "Nuestro DataBase Manager") {
+        @ContentAndMedia {
+            En nuestro caso haremos algunas adaptaciones en el código para que funcione con un patron [Singleton](<doc:Singleton>) y solo exista una sola instancia y de esa manera esa unica instancia sea accesible desde cualquier parte de la app
+            
+            @Image(source: <#file#>, alt: "<#accessible description#>")
+        }
+        
+        @Steps {
+            
+            @Step {
+                Primero vamos a definir el modelo de datos, en este caso definiremos una estructura para crear tareas o "Tasks" que solo tendra: el titulo, cuando fue creada, y si esta completa, adicionalmente tambien el campo de id(primary key en bd) y un identificador unico `UUID`
+                
+                Para saber más acerca de este struct: [Task](<doc:Task>)
+                
+                @Code(name: "Task.swift", file: Task-02-03.swift)
+            }
+            
+            @Step {
+                Crear la conexión a la base de datos
+                
+                @Code(name: "DataBaseManager.swift", file: DataBaseManager-02-01.swift)
+            }
+            
+            @Step {
+                Se define el esquema de la base de datos
+                
+                @Code(name: "DataBaseManager.swift", file: DataBaseManager-02-02.swift)
+            }
+            
+            @Step {
+                Lectura y escritura en la base de Datos. Para ello craremos funciones que se encargen del CRUD_(Create, Read, Update, Delete)_ 
+                
+                @Code(name: "DataBaseManager.swift", file: DataBaseManager-02-03.swift)
+            }
+            
+           
+            
+           
+            
+            
+        }
+    }
+}

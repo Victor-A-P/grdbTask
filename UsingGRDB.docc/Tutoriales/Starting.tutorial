@@ -1,0 +1,105 @@
+@Tutorial(time: 20) {
+    @Intro(title: "Primeros Pasos") {
+        Toda la configuración inicial que debes de tener en cuanta antes de poder trabajar con GRDB
+        
+        @Image(source: <#file#>, alt: "<#accessible description#>")
+    }
+    
+    @Section(title: "Creando tu Proyecto") {
+        @ContentAndMedia {
+            <#text#>
+            
+            @Image(source: <#file#>, alt: "<#accessible description#>")
+        }
+        
+        @Steps {
+            @Step {
+                Tras abrir XCode y elegir la opción de crear un nuevo Proyecto, seleccionaremos una "App" en "iOS"
+                
+                @Image(source: Paso1.png, alt: "")
+            }
+            
+            @Step {
+                Nos aparecerá una ventana como la que se observa a la derecha en donde debes de nombrar tu app, y si ya tienes tu cuenta de developer los siguientes campos ya deberían estar rellenos
+                
+                @Image(source: Paso2.png, alt: "<#accessible description#>") 
+            }
+            
+            @Step {
+                En este paso nos aseguramos de elegir `SwiftUI` como interfaz y `Swift` como lenguaje que vamos a utilizar 
+                @Image(source: Paso3.png, alt: "<#accessible description#>") 
+            }
+        }
+    }
+    
+    
+    @Section(title: "Añadiendo GRDB") {
+        @ContentAndMedia {
+            
+            
+            @Image(source: <#file#>, alt: "<#accessible description#>")
+        }
+        
+        @Steps {
+            @Step {
+                Tras crear el proyecto nos dirijiremos a el menu contextual ubicado en la parte superior, en la pestaña "File" o "Archivo" donde encontraremos la opción de "Añadir package dependecy"
+                
+                @Image(source: Paso4.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                Nos abrirá una ventana, y en la barra de busqueda de esta introduciremos el siguiente link:
+                
+                https://github.com/groue/GRDB.swift.git
+                
+                @Image(source: Paso5.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                Tras ingresar el link, aparecerán las opciones de dependencias que podemos agregar
+                
+                @Image(source: Paso6.png, alt: "")
+            }
+            
+            @Step {
+                Seleccionaremos la dependecia `grdb.swift`
+                
+                @Image(source: Paso7.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                En la parte de dependency rule selecionaremos "exact versión" y ingresaremos el numero de versión `6.29.2` y le damos al boton de "Add package"
+                
+                @Image(source: Paso8.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                Nos aparecerá una nueva pestaña donde seleccionaremos el target, donde eligiras tu proyecto y para GRDB Dynamic pondremos la opción "none"
+                
+                @Image(source: Paso9.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                Tras seleccionar los targets para GRDB le damos al boton "Add Package" 
+                
+                @Image(source: Paso10.png, alt: "<#accessible description#>")
+            }
+            
+            @Step {
+                Y tras ese proceso te debería de aparecer en el menú izquierdo 
+                
+                @Image(source: Paso11.png, alt: "<#accessible description#>")
+            }
+            
+        }
+    }
+    
+    
+    
+    @Chapter(name: "Código") {
+        
+        @Image(source: , alt: "")
+        
+        @TutorialReference(tutorial: "doc:DBManager")
+    }
+    
